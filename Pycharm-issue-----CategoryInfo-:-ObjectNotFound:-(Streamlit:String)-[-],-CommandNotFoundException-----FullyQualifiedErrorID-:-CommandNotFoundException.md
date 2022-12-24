@@ -30,4 +30,14 @@ Steps:
 
 6. Run your Pycharm again and install library. **(Hope your issue has been solved)**
 
+# Another Case
 
+Already installed the streamlit library successfully but still getting issue while running your streamlit program using command
+
+ `streamlit run app.py`
+
+then use command
+
+ `py -m streamlit run app.py`
+
+hope it will work for you.
